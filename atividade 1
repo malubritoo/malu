@@ -1,0 +1,54 @@
+<html>
+ <head>
+ <title>MINHA PAGINA HTML</title>
+ </head>
+ <style>
+  body{ background-color: rgb(253, 238, 241) }
+h1{
+ color:rgb(0, 0, 0);
+ font:200
+ text:200
+ } 
+ h3{
+ color:rgb(0, 0, 0);
+ font: size1rem
+ text
+align:justify
+ font-family:courier new
+ } 
+</style>
+<body> 
+ <h1>Bem-vindo á minha página!</h1>
+ <h2>Vamos falar sobre o CEEP?</h2><br><br>
+
+ <a href="minha pagina html - maria luisa brito de lima.html"></a>
+
+<html>
+ <head>
+ <title>Vamos falar sobre o ceep</title>
+ </head>
+ <style>
+  body{ background-color: rgb(253, 238, 241) }
+h1{
+ color:rgb(0, 0, 0);
+ font:200
+ text:200
+ } 
+ h3{
+ color:rgb(0, 0, 0);
+ font
+ size1rem
+ text
+align:justify
+font-family:courier new
+ } 
+</style>
+<body> 
+<h1>ORIGEM DO CEEP:</h1>
+<h2>O Centro Estadual de Educação Profissional Professora Lourdinha Guerra (CEEP Lourdinha Guerra) é uma instituição pública de ensino técnico, fruto de trabalho coletivo comprometido com a educação, destacando-se como referência no ensino profissionalizante, conforme informações de suas redes sociais e registros escolares.</h2><br><br>
+<h1>QUEM É LOURDINHA GUERRA?</h1>
+<h2>Lourdinha Guerra (Maria de Lourdes Guerra) foi uma educadora brasileira homenageada como patrona do Centro Estadual de Educação Profissional (CEEP) Professora Lourdinha Guerra</h2>
+<h3>Sua trajetória é marcada pela dedicação ao ensino público e à formação técnica, sendo uma figura de destaque na educação potiguar. </h2>
+<img src="https://folhadesabara.com.br/images/noticias/35979/75aba77af8aaa7f5a8d79f2cae2f4a38.webp"
+</body> 
+
